@@ -2,8 +2,8 @@ from setuptools import setup, find_packages
 
 setup(
     name="mqtt_logging_python",
-    version="1.1.0",
-    packages=find_packages(), # Automatically finds source folders containing __init__.py
+    version="1.1.2",
+    py_modules=["mqtt_handler"],
     install_requires=[
         "paho-mqtt"
     ],
