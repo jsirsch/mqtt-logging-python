@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="mqtt_logging_python",
+    name="mqtt_handler",
     version="1.1.2",
     py_modules=["mqtt_handler"],
     install_requires=[
