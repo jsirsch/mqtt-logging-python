@@ -5,7 +5,7 @@ setup(
     version="1.0.0",
     packages=find_packages(), # Automatically finds source folders containing __init__.py
     install_requires=[
-        "paho"
+        "paho-mqtt"
     ],
     
     # Metadata
